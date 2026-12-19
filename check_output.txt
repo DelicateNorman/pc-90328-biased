@@ -1,0 +1,12 @@
+python3 -I -B submission/pencil.py
+order, block size, tests, full-product rank failures 3 3 246078 15876
+order, block size, tests, full-product rank failures 4 2 171990 5796
+joint numerators, l1 vs unsigned conditioning 64 7370752 2408704
+
+python3 -I -B submission/polar.py
+2 27648 [((0, 0), 13824), ((1, 0), 2816), ((1, 1), 8448), ((2, 0), 152), ((2, 1), 1368), ((2, 2), 912), ((3, 0), 2), ((3, 1), 42), ((3, 2), 84)]
+4 6912 [((0, 0), 3420), ((1, 0), 217), ((1, 1), 2621), ((2, 0), 14), ((2, 1), 100), ((2, 2), 510), ((3, 0), 1), ((3, 1), 2), ((3, 2), 5), ((3, 3), 22)]
+
+python3 -I -B submission/groups.py
+independent row pairs by minimum weight [(1, 1260), (2, 3066), (3, 2835), (4, 840)]
+16382 block patterns and all marked counts through 11 sites
